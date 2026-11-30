@@ -13,7 +13,7 @@ A member enters a monthly pension contribution. The requirements are:
 | Document | What it shows |
 |---|---|
 | [Requirements review](Requirements-review.pdf) | Gaps and ambiguities found in the requirements, each with problem, impact, question for the business analyst and priority |
-| [Test cases](Test-Cases.pdf) | 9 test cases using boundary value analysis and invalid-input tests, with results and links to Jira tickets |
+| [Test cases](Test-design-and-traceability.pdf) | 10 test cases using (BVA and EP), decision table, state transition and traceability matrix and links to Jira tickets |
 | [Jira screenshots](Kanban-Board.pdf) | Kanban board, bug reports and requirement review tickets |
 
 ## What I did
